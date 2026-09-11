@@ -183,6 +183,51 @@ export default function Home() {
             </a>
           </div>
         </section>
+
+        <section
+          aria-labelledby="experience-detail-heading"
+          className="bg-ivory px-6 py-20 sm:py-24 lg:px-10 lg:py-32"
+        >
+          <div className="mx-auto grid max-w-[1400px] items-center gap-14 lg:grid-cols-[1.25fr_0.75fr] lg:gap-24">
+            <div
+              aria-hidden="true"
+              className="relative min-h-[20rem] overflow-hidden bg-stone-200 sm:min-h-[28rem] lg:min-h-[34rem]"
+            >
+              <div className="absolute inset-5 border border-ivory sm:inset-8" />
+              <div className="absolute inset-0 bg-[linear-gradient(90deg,transparent_0%,transparent_49%,rgba(54,70,43,0.1)_49%,rgba(54,70,43,0.1)_50%,transparent_50%),linear-gradient(0deg,transparent_0%,transparent_68%,rgba(247,244,236,0.35)_68%,rgba(247,244,236,0.35)_69%,transparent_69%)]" />
+              <div className="absolute bottom-8 left-8 border-l-2 border-olive-800 pl-4 sm:bottom-12 sm:left-12">
+                <p className="text-xs font-semibold uppercase tracking-[0.2em] text-stone-600">Blithe Dental office</p>
+                <p className="mt-2 font-display text-2xl text-olive-950">Photography coming soon</p>
+              </div>
+            </div>
+
+            <div className="max-w-xl">
+              <p className="mb-6 text-xs font-semibold uppercase tracking-[0.24em] text-stone-600">
+                The Blithe Dental experience
+              </p>
+              <h2
+                id="experience-detail-heading"
+                className="font-display text-[clamp(2.75rem,5vw,4.75rem)] leading-[0.98] text-olive-950"
+              >
+                Designed to feel a little more comfortable.
+              </h2>
+              <p className="mt-7 max-w-lg text-lg leading-8 text-charcoal/75">
+                A dental visit can feel easier when you know what to expect. Blithe Dental aims to create a welcoming experience built around clear communication, thoughtful attention, and a gentle approach to care.
+              </p>
+              <ul className="mt-9 space-y-3 border-t border-stone-300 pt-6 text-sm font-medium text-olive-950">
+                <li>Clear communication</li>
+                <li>Thoughtful attention</li>
+                <li>A gentle approach</li>
+              </ul>
+              <a
+                href="/about"
+                className="mt-9 inline-flex min-h-11 items-center border-b border-olive-900 pb-2 text-sm font-semibold text-olive-950 transition-colors hover:border-olive-700 hover:text-olive-700 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-olive-900"
+              >
+                Visit Our Office
+              </a>
+            </div>
+          </div>
+        </section>
       </main>
     </div>
   );
