@@ -4,7 +4,7 @@ export default function Home() {
   return (
     <div className="flex min-h-screen flex-col">
       <Header />
-      <main className="flex flex-1 items-center">
+      <main className="flex flex-1 flex-col">
         <section className="mx-auto grid w-full max-w-[1400px] items-center gap-14 px-6 py-16 sm:py-20 lg:grid-cols-[1fr_1.1fr] lg:gap-20 lg:px-10 lg:py-24">
           <div className="animate-rise max-w-2xl">
             <p className="mb-7 text-xs font-semibold uppercase tracking-[0.24em] text-stone-600">
@@ -40,6 +40,46 @@ export default function Home() {
               <p className="font-display text-2xl leading-tight text-olive-950">A softer approach to your smile.</p>
               <p className="mt-3 text-xs uppercase tracking-[0.16em] text-stone-600">Practice photography coming soon</p>
             </div>
+          </div>
+        </section>
+
+        <section
+          aria-labelledby="experience-heading"
+          className="bg-olive-100 px-6 py-20 sm:py-24 lg:px-10 lg:py-28"
+        >
+          <div className="mx-auto grid max-w-[1400px] gap-14 lg:grid-cols-[0.9fr_1.1fr] lg:gap-24">
+            <div className="max-w-xl">
+              <p className="mb-6 text-xs font-semibold uppercase tracking-[0.24em] text-stone-600">
+                Dentistry with a gentle touch
+              </p>
+              <h2
+                id="experience-heading"
+                className="font-display text-[clamp(2.75rem,5vw,4.75rem)] leading-[0.98] text-olive-950"
+              >
+                A different kind of dental experience.
+              </h2>
+              <p className="mt-7 max-w-lg text-lg leading-8 text-charcoal/75">
+                We believe dental care should feel comfortable, personal, and welcoming, with thoughtful attention given to each patient.
+              </p>
+            </div>
+
+            <ul className="grid self-center border-y border-olive-700/30 md:grid-cols-3 md:border-y-0">
+              <li className="border-b border-olive-700/30 py-7 md:border-b-0 md:border-r md:px-7 md:py-5 md:first:pl-0">
+                <span aria-hidden="true" className="mb-5 block h-2 w-2 bg-olive-800" />
+                <h3 className="font-display text-2xl text-olive-950">Gentle care</h3>
+                <p className="mt-3 text-sm leading-6 text-charcoal/70">A considered approach that keeps your comfort in view.</p>
+              </li>
+              <li className="border-b border-olive-700/30 py-7 md:border-b-0 md:border-r md:px-7 md:py-5">
+                <span aria-hidden="true" className="mb-5 block h-2 w-2 bg-olive-800" />
+                <h3 className="font-display text-2xl text-olive-950">Personal attention</h3>
+                <p className="mt-3 text-sm leading-6 text-charcoal/70">Space for your questions, needs, and individual experience.</p>
+              </li>
+              <li className="py-7 md:px-7 md:py-5 md:last:pr-0">
+                <span aria-hidden="true" className="mb-5 block h-2 w-2 bg-olive-800" />
+                <h3 className="font-display text-2xl text-olive-950">A welcoming environment</h3>
+                <p className="mt-3 text-sm leading-6 text-charcoal/70">A calm setting designed to help you feel at ease.</p>
+              </li>
+            </ul>
           </div>
         </section>
       </main>
