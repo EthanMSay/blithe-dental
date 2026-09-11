@@ -123,6 +123,66 @@ export default function Home() {
             </div>
           </div>
         </section>
+
+        <section
+          aria-labelledby="services-heading"
+          className="bg-olive-900 px-6 py-20 text-ivory sm:py-24 lg:px-10 lg:py-28"
+        >
+          <div className="mx-auto max-w-[1400px]">
+            <div className="max-w-2xl">
+              <p className="mb-6 text-xs font-semibold uppercase tracking-[0.24em] text-olive-100/75">
+                Our services
+              </p>
+              <h2
+                id="services-heading"
+                className="font-display text-[clamp(2.75rem,5vw,4.75rem)] leading-[0.98]"
+              >
+                Care for every stage of your smile.
+              </h2>
+              <p className="mt-7 max-w-2xl text-lg leading-8 text-ivory/75">
+                From routine preventive care to restorative and cosmetic treatment, Blithe Dental focuses on thoughtful, personalized dentistry designed around each patient&apos;s needs.
+              </p>
+            </div>
+
+            <ul className="mt-16 grid border-t border-ivory/20 md:grid-cols-2">
+              <li className="border-b border-ivory/20 py-8 md:pr-10 lg:py-10">
+                <span aria-hidden="true" className="text-sm tracking-[0.16em] text-olive-100/65">01</span>
+                <h3 className="mt-5 font-display text-3xl">Cosmetic Dentistry</h3>
+                <p className="mt-3 max-w-md text-sm leading-6 text-ivory/70">
+                  Thoughtful cosmetic care focused on the appearance and confidence of your smile.
+                </p>
+              </li>
+              <li className="border-b border-ivory/20 py-8 md:pl-10 lg:py-10">
+                <span aria-hidden="true" className="text-sm tracking-[0.16em] text-olive-100/65">02</span>
+                <h3 className="mt-5 font-display text-3xl">Restorations</h3>
+                <p className="mt-3 max-w-md text-sm leading-6 text-ivory/70">
+                  Restorative treatment designed to support comfort, function, and long-term oral health.
+                </p>
+              </li>
+              <li className="border-b border-ivory/20 py-8 md:pr-10 lg:py-10">
+                <span aria-hidden="true" className="text-sm tracking-[0.16em] text-olive-100/65">03</span>
+                <h3 className="mt-5 font-display text-3xl">Periodontal Care</h3>
+                <p className="mt-3 max-w-md text-sm leading-6 text-ivory/70">
+                  Care focused on supporting healthy gums and the foundation of your smile.
+                </p>
+              </li>
+              <li className="border-b border-ivory/20 py-8 md:border-b-0 md:pl-10 lg:py-10">
+                <span aria-hidden="true" className="text-sm tracking-[0.16em] text-olive-100/65">04</span>
+                <h3 className="mt-5 font-display text-3xl">Preventive Cleaning</h3>
+                <p className="mt-3 max-w-md text-sm leading-6 text-ivory/70">
+                  Routine preventive care to help maintain oral health over time.
+                </p>
+              </li>
+            </ul>
+
+            <a
+              href="/services"
+              className="mt-12 inline-flex min-h-11 items-center border-b border-ivory pb-2 text-sm font-semibold text-ivory transition-colors hover:border-olive-100 hover:text-olive-100 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-ivory"
+            >
+              Explore All Services
+            </a>
+          </div>
+        </section>
       </main>
     </div>
   );
