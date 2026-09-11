@@ -44,48 +44,8 @@ export default function Home() {
         </section>
 
         <section
-          aria-labelledby="experience-heading"
-          className="bg-olive-100 px-6 py-20 sm:py-24 lg:px-10 lg:py-28"
-        >
-          <div className="mx-auto grid max-w-[1400px] gap-14 lg:grid-cols-[0.9fr_1.1fr] lg:gap-24">
-            <div className="max-w-xl">
-              <p className="mb-6 text-xs font-semibold uppercase tracking-[0.24em] text-stone-600">
-                Dentistry with a gentle touch
-              </p>
-              <h2
-                id="experience-heading"
-                className="font-display text-[clamp(2.75rem,5vw,4.75rem)] leading-[0.98] text-olive-950"
-              >
-                A different kind of dental experience.
-              </h2>
-              <p className="mt-7 max-w-lg text-lg leading-8 text-charcoal/75">
-                We believe dental care should feel comfortable, personal, and welcoming, with thoughtful attention given to each patient.
-              </p>
-            </div>
-
-            <ul className="grid self-center border-y border-olive-700/30 md:grid-cols-3 md:border-y-0">
-              <li className="border-b border-olive-700/30 py-7 md:border-b-0 md:border-r md:px-7 md:py-5 md:first:pl-0">
-                <span aria-hidden="true" className="mb-5 block h-2 w-2 bg-olive-800" />
-                <h3 className="font-display text-2xl text-olive-950">Gentle care</h3>
-                <p className="mt-3 text-sm leading-6 text-charcoal/70">A considered approach that keeps your comfort in view.</p>
-              </li>
-              <li className="border-b border-olive-700/30 py-7 md:border-b-0 md:border-r md:px-7 md:py-5">
-                <span aria-hidden="true" className="mb-5 block h-2 w-2 bg-olive-800" />
-                <h3 className="font-display text-2xl text-olive-950">Personal attention</h3>
-                <p className="mt-3 text-sm leading-6 text-charcoal/70">Space for your questions, needs, and individual experience.</p>
-              </li>
-              <li className="py-7 md:px-7 md:py-5 md:last:pr-0">
-                <span aria-hidden="true" className="mb-5 block h-2 w-2 bg-olive-800" />
-                <h3 className="font-display text-2xl text-olive-950">A welcoming environment</h3>
-                <p className="mt-3 text-sm leading-6 text-charcoal/70">A calm setting designed to help you feel at ease.</p>
-              </li>
-            </ul>
-          </div>
-        </section>
-
-        <section
           aria-labelledby="doctor-heading"
-          className="bg-ivory px-6 py-20 sm:py-24 lg:px-10 lg:py-32"
+          className="bg-ivory px-6 py-16 sm:py-20 lg:px-10 lg:py-24"
         >
           <div className="mx-auto grid max-w-[1400px] items-center gap-14 lg:grid-cols-[1.1fr_0.9fr] lg:gap-24">
             <div
@@ -112,7 +72,7 @@ export default function Home() {
                 Personal care starts with listening.
               </h2>
               <p className="mt-7 max-w-lg text-lg leading-8 text-charcoal/75">
-                Dr. Jade T. Ong believes a dental visit should feel personal, comfortable, and unhurried. At Blithe Dental, thoughtful communication and a gentle approach help shape the experience from the moment you arrive.
+                Dr. Jade T. Ong believes dental care should feel comfortable, personal, and welcoming. At Blithe Dental, thoughtful communication and a gentle approach help shape an unhurried experience from the moment you arrive.
               </p>
               <a
                 href="/about"
@@ -186,7 +146,7 @@ export default function Home() {
 
         <section
           aria-labelledby="experience-detail-heading"
-          className="bg-ivory px-6 py-20 sm:py-24 lg:px-10 lg:py-32"
+          className="bg-ivory px-6 py-16 sm:py-20 lg:px-10 lg:py-24"
         >
           <div className="mx-auto grid max-w-[1400px] items-center gap-14 lg:grid-cols-[1.25fr_0.75fr] lg:gap-24">
             <div
