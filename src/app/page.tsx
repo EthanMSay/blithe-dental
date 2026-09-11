@@ -82,6 +82,47 @@ export default function Home() {
             </ul>
           </div>
         </section>
+
+        <section
+          aria-labelledby="doctor-heading"
+          className="bg-ivory px-6 py-20 sm:py-24 lg:px-10 lg:py-32"
+        >
+          <div className="mx-auto grid max-w-[1400px] items-center gap-14 lg:grid-cols-[1.1fr_0.9fr] lg:gap-24">
+            <div
+              aria-hidden="true"
+              className="relative min-h-[26rem] overflow-hidden bg-stone-200 sm:min-h-[34rem] lg:min-h-[39rem] lg:-translate-y-4"
+            >
+              <div className="absolute inset-5 border border-ivory sm:inset-8" />
+              <div className="absolute left-1/2 top-1/2 h-56 w-56 -translate-x-1/2 -translate-y-1/2 border border-olive-800/35 sm:h-72 sm:w-72" />
+              <div className="absolute left-1/2 top-1/2 h-40 w-40 -translate-x-1/2 -translate-y-1/2 border border-ivory sm:h-52 sm:w-52" />
+              <div className="absolute bottom-8 left-8 border-l-2 border-olive-800 pl-4 sm:bottom-12 sm:left-12">
+                <p className="text-xs font-semibold uppercase tracking-[0.2em] text-stone-600">Dr. Ong portrait</p>
+                <p className="mt-2 font-display text-2xl text-olive-950">Photography coming soon</p>
+              </div>
+            </div>
+
+            <div className="max-w-xl lg:pl-4">
+              <p className="mb-6 text-xs font-semibold uppercase tracking-[0.24em] text-stone-600">
+                Meet Dr. Jade T. Ong
+              </p>
+              <h2
+                id="doctor-heading"
+                className="font-display text-[clamp(2.75rem,5vw,4.75rem)] leading-[0.98] text-olive-950"
+              >
+                Personal care starts with listening.
+              </h2>
+              <p className="mt-7 max-w-lg text-lg leading-8 text-charcoal/75">
+                Dr. Jade T. Ong believes a dental visit should feel personal, comfortable, and unhurried. At Blithe Dental, thoughtful communication and a gentle approach help shape the experience from the moment you arrive.
+              </p>
+              <a
+                href="/about"
+                className="mt-9 inline-flex min-h-11 items-center border-b border-olive-900 pb-2 text-sm font-semibold text-olive-950 transition-colors hover:border-olive-700 hover:text-olive-700 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-olive-900"
+              >
+                Meet Dr. Ong
+              </a>
+            </div>
+          </div>
+        </section>
       </main>
     </div>
   );
