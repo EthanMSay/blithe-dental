@@ -21,7 +21,7 @@ export default function Home() {
                 href="/contact"
                 className="inline-flex min-h-12 items-center justify-center bg-olive-900 px-6 text-sm font-semibold text-ivory transition-colors hover:bg-olive-800 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-olive-900"
               >
-                Book an Appointment
+                Request an Appointment
               </a>
               <a
                 href="/contact"

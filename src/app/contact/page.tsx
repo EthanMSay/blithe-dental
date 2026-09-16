@@ -81,7 +81,7 @@ export default function ContactPage() {
                     <p className="text-sm font-medium uppercase tracking-[0.16em] text-stone-600">
                       Fax
                     </p>
-                    <p className="mt-3 text-base text-charcoal/75">(818) 908-1175</p>
+                    <p className="mt-3 text-base text-charcoal/75">(818) 908-1166</p>
                   </div>
 
                   <a

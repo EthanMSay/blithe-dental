@@ -42,7 +42,7 @@ export function Header() {
             href="/contact"
             className="ml-2 inline-flex min-h-11 items-center justify-center bg-olive-900 px-5 text-sm font-semibold text-ivory transition-colors hover:bg-olive-800 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-olive-900"
           >
-            Book Appointment
+            Request an Appointment
           </a>
         </nav>
 
@@ -63,7 +63,7 @@ export function Header() {
               href="/contact"
               className="inline-flex min-h-11 items-center justify-center bg-olive-900 px-4 text-sm font-semibold text-ivory transition-colors hover:bg-olive-800 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-olive-900"
             >
-              Book Appointment
+              Request an Appointment
             </a>
           </nav>
         </details>
