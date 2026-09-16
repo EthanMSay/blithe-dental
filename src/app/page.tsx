@@ -30,7 +30,10 @@ export default function Home() {
                 Call Our Office
               </a>
             </div>
-            <p className="mt-12 text-sm font-medium tracking-[0.08em] text-stone-600">Van Nuys, California</p>
+              <p className="mt-12 text-sm font-medium leading-6 tracking-[0.08em] text-stone-600">
+                <span className="block">15243 Vanowen Street</span>
+                <span className="block">Van Nuys, California</span>
+              </p>
           </div>
 
           <div className="animate-rise relative min-h-[24rem] overflow-hidden bg-stone-200 sm:min-h-[32rem] lg:min-h-[39rem]" aria-label="Future practice photography placeholder">
@@ -184,6 +187,37 @@ export default function Home() {
                 className="mt-9 inline-flex min-h-11 items-center border-b border-olive-900 pb-2 text-sm font-semibold text-olive-950 transition-colors hover:border-olive-700 hover:text-olive-700 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-olive-900"
               >
                 Visit Our Office
+              </a>
+            </div>
+          </div>
+        </section>
+
+        <section
+          aria-labelledby="visit-heading"
+          className="bg-olive-100 px-6 py-14 sm:py-16 lg:px-10 lg:py-20"
+        >
+          <div className="mx-auto grid max-w-[1400px] items-center gap-8 md:grid-cols-[1fr_auto] md:gap-12">
+            <div>
+              <p className="mb-4 text-xs font-semibold uppercase tracking-[0.24em] text-stone-600">Ready to visit?</p>
+              <h2 id="visit-heading" className="font-display text-[clamp(2.5rem,4vw,4rem)] leading-none text-olive-950">
+                Ready to plan your visit?
+              </h2>
+              <p className="mt-5 max-w-xl text-base leading-7 text-charcoal/75">
+                Get in touch with Blithe Dental to ask a question or request an appointment.
+              </p>
+            </div>
+            <div className="flex flex-col gap-3 sm:flex-row md:flex-col lg:flex-row">
+              <a
+                href="/contact"
+                className="inline-flex min-h-11 items-center justify-center bg-olive-900 px-5 text-sm font-semibold text-ivory transition-colors hover:bg-olive-800 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-olive-900"
+              >
+                Request an Appointment
+              </a>
+              <a
+                href="/contact"
+                className="inline-flex min-h-11 items-center justify-center border border-olive-900 px-5 text-sm font-semibold text-olive-950 transition-colors hover:bg-ivory focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-olive-900"
+              >
+                Call Our Office
               </a>
             </div>
           </div>
