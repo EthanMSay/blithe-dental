@@ -1,3 +1,4 @@
+import Image from "next/image";
 import Link from "next/link";
 
 const navigation = [
@@ -12,12 +13,21 @@ export function Footer() {
     <footer className="bg-olive-950 px-6 py-12 text-ivory sm:py-14 lg:px-10">
       <div className="mx-auto grid max-w-[1400px] gap-10 border-t border-ivory/20 pt-8 sm:grid-cols-[1fr_auto] sm:items-start sm:gap-16">
         <div>
-          <Link
-            href="/"
-            className="font-display text-2xl leading-none transition-colors hover:text-olive-100 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-ivory"
-          >
-            Jade T. Ong, DDS
-          </Link>
+          <div className="flex items-center gap-3">
+            <Image
+              src="/photos/jto-logo.jfif"
+              alt="Jade T. Ong, DDS logo"
+              width={24}
+              height={24}
+              className="h-6 w-auto opacity-90"
+            />
+            <Link
+              href="/"
+              className="font-display text-2xl leading-none transition-colors hover:text-olive-100 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-ivory"
+            >
+              Jade T. Ong, DDS
+            </Link>
+          </div>
           <p className="mt-3 text-xs font-semibold uppercase tracking-[0.2em] text-olive-100/70">
             Dentistry With A Gentle Touch
           </p>

@@ -1,3 +1,4 @@
+import Image from "next/image";
 import Link from "next/link";
 
 const navigation = [
@@ -27,12 +28,21 @@ export function Header() {
   return (
     <header className="relative z-10 border-b border-stone-300/70 bg-ivory/90">
       <div className="mx-auto flex max-w-7xl items-center justify-between px-6 py-5 lg:px-10">
-        <Link href="/" className="group flex flex-col" aria-label="Jade T. Ong, DDS home">
-          <span className="font-display text-[1.45rem] leading-none text-olive-950 transition-colors group-hover:text-olive-700">
-            Jade T. Ong, DDS
-          </span>
-          <span className="mt-2 text-[0.62rem] font-semibold uppercase tracking-[0.2em] text-stone-600">
-            Dentistry With A Gentle Touch
+        <Link href="/" className="group flex items-center gap-3" aria-label="Jade T. Ong, DDS home">
+          <Image
+            src="/photos/jto-logo.jfif"
+            alt="Jade T. Ong, DDS logo"
+            width={32}
+            height={32}
+            className="h-8 w-auto shrink-0"
+          />
+          <span className="flex flex-col">
+            <span className="font-display text-[1.45rem] leading-none text-olive-950 transition-colors group-hover:text-olive-700">
+              Jade T. Ong, DDS
+            </span>
+            <span className="mt-2 text-[0.62rem] font-semibold uppercase tracking-[0.2em] text-stone-600">
+              Dentistry With A Gentle Touch
+            </span>
           </span>
         </Link>
 
