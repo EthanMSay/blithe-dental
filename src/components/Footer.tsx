@@ -15,7 +15,7 @@ export function Footer() {
         <div>
           <div className="flex items-center gap-3">
             <Image
-              src="/photos/jto-logo.jfif"
+              src="/photos/jto-logo.png"
               alt="Jade T. Ong, DDS logo"
               width={24}
               height={24}
