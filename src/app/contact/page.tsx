@@ -97,6 +97,43 @@ export default function ContactPage() {
             </div>
           </div>
         </section>
+
+        <section className="border-t border-stone-300 bg-olive-50 px-6 py-16 sm:py-20 lg:px-10 lg:py-24">
+          <div className="mx-auto grid max-w-[1400px] gap-10 lg:grid-cols-[0.95fr_1.05fr] lg:items-center">
+            <div>
+              <p className="text-xs font-semibold uppercase tracking-[0.24em] text-stone-600">
+                Visit Our Office
+              </p>
+              <h2 className="mt-4 font-display text-[clamp(2.6rem,4vw,4rem)] leading-[0.98] text-olive-950">
+                Find us in Van Nuys.
+              </h2>
+              <p className="mt-6 text-base leading-7 text-charcoal/75">
+                Jade T. Ong, DDS, Inc.<br />
+                15243 Vanowen Street, Suite 404<br />
+                Van Nuys, CA 91405
+              </p>
+
+              <a
+                href={googleMapsHref}
+                target="_blank"
+                rel="noreferrer noopener"
+                className="mt-8 inline-flex min-h-12 items-center justify-center bg-olive-900 px-5 text-sm font-semibold text-ivory transition-colors hover:bg-olive-800 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-olive-900"
+              >
+                Get Directions
+              </a>
+            </div>
+
+            <div className="min-h-[340px] border border-stone-300 bg-ivory/60">
+              <iframe
+                title="Map to Jade T. Ong, DDS, Inc. in Van Nuys, California"
+                src="https://www.google.com/maps?q=15243+Vanowen+Street,+Suite+404,+Van+Nuys,+CA+91405&z=15&output=embed"
+                className="h-full min-h-[340px] w-full border-0"
+                loading="lazy"
+                referrerPolicy="no-referrer-when-downgrade"
+              />
+            </div>
+          </div>
+        </section>
       </main>
     </div>
   );
