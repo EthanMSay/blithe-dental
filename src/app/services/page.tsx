@@ -101,7 +101,7 @@ export default function ServicesPage() {
                 {serviceCategories.map(
                   ({ number, title, description, procedures, images, image, imageAlt }) => (
                     <li key={title} className="py-8 lg:py-10">
-                      <div className="grid gap-6 lg:grid-cols-[14rem_minmax(0,1fr)] lg:items-start lg:gap-10">
+                      <div className="grid gap-6 lg:grid-cols-[14rem_minmax(0,1fr)] lg:items-start lg:gap-x-[4.5rem] lg:gap-y-10">
                         <div className="flex items-start gap-4 lg:block lg:pr-2 lg:pt-1.5">
                           <span className="text-sm tracking-[0.18em] text-olive-100/70">
                             {number}
