@@ -101,7 +101,7 @@ export default function ServicesPage() {
                 {serviceCategories.map(
                   ({ number, title, description, procedures, images, image, imageAlt }) => (
                     <li key={title} className="py-8 lg:py-10">
-                      <div className="grid gap-6 lg:grid-cols-[14rem_minmax(0,1fr)] lg:items-start lg:gap-8">
+                      <div className="grid gap-6 lg:grid-cols-[14rem_minmax(0,1fr)] lg:items-start lg:gap-10">
                         <div className="flex items-start gap-4 lg:block lg:pr-2 lg:pt-1.5">
                           <span className="text-sm tracking-[0.18em] text-olive-100/70">
                             {number}
@@ -111,13 +111,13 @@ export default function ServicesPage() {
                           </h2>
                         </div>
 
-                        <div className="flex min-w-0 flex-col gap-5 lg:pl-4 lg:pt-1.5">
-                          <p className="max-w-2xl text-base leading-7 text-ivory/80">
+                        <div className="flex min-w-0 w-full max-w-[58rem] flex-col gap-5 lg:pl-4 lg:pt-1.5">
+                          <p className="w-full max-w-[45rem] text-base leading-7 text-ivory/80">
                             {description}
                           </p>
 
                           {procedures ? (
-                            <ul className="grid max-w-2xl gap-x-8 gap-y-2 text-sm leading-6 text-ivory/80 sm:grid-cols-2">
+                            <ul className="grid w-full max-w-[45rem] gap-x-8 gap-y-2 text-sm leading-6 text-ivory/80 sm:grid-cols-2">
                               {procedures.map((procedure) => (
                                 <li
                                   key={procedure}
@@ -130,7 +130,7 @@ export default function ServicesPage() {
                           ) : null}
 
                           {images ? (
-                            <div className="grid max-w-[40rem] gap-4 md:grid-cols-2">
+                            <div className="grid w-full max-w-[56rem] gap-4 self-center md:grid-cols-2">
                               {images.map(({ src, alt }) => (
                                 <div
                                   key={src}
@@ -141,7 +141,7 @@ export default function ServicesPage() {
                                       src={src}
                                       alt={alt}
                                       fill
-                                      sizes="(max-width: 768px) 100vw, 20rem"
+                                      sizes="(max-width: 768px) 100vw, 28rem"
                                       className="object-contain p-3"
                                     />
                                   </div>
@@ -149,13 +149,13 @@ export default function ServicesPage() {
                               ))}
                             </div>
                           ) : image ? (
-                            <div className="w-full max-w-[28rem] overflow-hidden border border-ivory/15 bg-ivory/5">
+                            <div className="w-full max-w-[46rem] self-center overflow-hidden border border-ivory/15 bg-ivory/5">
                               <div className="relative aspect-[4/3] w-full">
                                 <Image
                                   src={image}
                                   alt={imageAlt ?? "Service illustration."}
                                   fill
-                                  sizes="(max-width: 1024px) 100vw, 28rem"
+                                  sizes="(max-width: 1024px) 100vw, 46rem"
                                   className="object-contain p-3"
                                 />
                               </div>
