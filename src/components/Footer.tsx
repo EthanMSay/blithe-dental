@@ -13,13 +13,13 @@ export function Footer() {
     <footer className="bg-olive-950 px-6 py-12 text-ivory sm:py-14 lg:px-10">
       <div className="mx-auto grid max-w-[1400px] gap-10 border-t border-ivory/20 pt-8 sm:grid-cols-[1fr_auto] sm:items-start sm:gap-16">
         <div>
-          <div className="flex items-center gap-3">
+          <div className="flex items-center gap-3.5">
             <Image
               src="/photos/jto-logo.png"
               alt="Jade T. Ong, DDS logo"
-              width={24}
-              height={24}
-              className="h-6 w-auto opacity-90"
+              width={48}
+              height={48}
+              className="h-12 w-auto opacity-90"
             />
             <Link
               href="/"

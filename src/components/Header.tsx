@@ -32,9 +32,9 @@ export function Header() {
           <Image
             src="/photos/jto-logo.png"
             alt="Jade T. Ong, DDS logo"
-            width={32}
-            height={32}
-            className="h-8 w-auto shrink-0"
+            width={40}
+            height={40}
+            className="h-10 w-auto shrink-0"
           />
           <span className="flex flex-col">
             <span className="font-display text-[1.45rem] leading-none text-olive-950 transition-colors group-hover:text-olive-700">
@@ -48,12 +48,6 @@ export function Header() {
 
         <nav aria-label="Main navigation" className="hidden items-center gap-8 lg:flex">
           <NavigationLinks />
-          <a
-            href="/contact"
-            className="ml-2 inline-flex min-h-11 items-center justify-center bg-olive-900 px-5 text-sm font-semibold text-ivory transition-colors hover:bg-olive-800 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-olive-900"
-          >
-            Request an Appointment
-          </a>
         </nav>
 
         <details className="group relative lg:hidden">
@@ -69,12 +63,6 @@ export function Header() {
             className="absolute right-0 top-14 flex min-w-52 flex-col gap-5 border border-stone-300 bg-ivory p-5 shadow-[0_12px_30px_rgba(45,55,37,0.12)]"
           >
             <NavigationLinks />
-            <a
-              href="/contact"
-              className="inline-flex min-h-11 items-center justify-center bg-olive-900 px-4 text-sm font-semibold text-ivory transition-colors hover:bg-olive-800 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-olive-900"
-            >
-              Request an Appointment
-            </a>
           </nav>
         </details>
       </div>

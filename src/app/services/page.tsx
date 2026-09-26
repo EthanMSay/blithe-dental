@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Image from "next/image";
 import Link from "next/link";
 
 import { Header } from "@/components/Header";
@@ -21,18 +22,32 @@ const serviceCategories = [
     title: "Restorations",
     description:
       "Restorative treatment designed to support comfort, function, and long-term oral health.",
+    images: [
+      {
+        src: "/photos/dental-implant-diagram.gif",
+        alt: "Dental implant diagram showing a tooth implant in the jaw bone.",
+      },
+      {
+        src: "/photos/root-canal-therapy.gif",
+        alt: "Root canal therapy diagram showing the structure of a tooth and procedure steps.",
+      },
+    ],
   },
   {
     number: "03",
     title: "Periodontal Care",
     description:
       "Care focused on supporting healthy gums and the foundation of your smile.",
+    image: "/photos/periodontal-disease.jpg",
+    imageAlt: "Illustration comparing healthy gums and periodontal disease.",
   },
   {
     number: "04",
     title: "Preventive Cleaning",
     description:
       "Routine preventive care to help maintain oral health over time.",
+    image: "/photos/dental-xray.jpg",
+    imageAlt: "Dental X-ray showing a patient’s teeth and supporting oral structures.",
   },
 ];
 
@@ -62,9 +77,9 @@ export default function ServicesPage() {
           <div className="mx-auto max-w-[1400px]">
             <div className="border-t border-ivory/20">
               <ul className="divide-y divide-ivory/20">
-                {serviceCategories.map(({ number, title, description }) => (
+                {serviceCategories.map(({ number, title, description, images, image, imageAlt }) => (
                   <li key={title} className="py-8 lg:py-10">
-                    <div className="grid gap-6 lg:grid-cols-[12rem_1fr] lg:items-start lg:gap-10">
+                    <div className="grid gap-6 lg:grid-cols-[12rem_minmax(0,1fr)] lg:items-start lg:gap-10">
                       <div className="flex items-start gap-4 lg:block">
                         <span className="text-sm tracking-[0.18em] text-olive-100/70">
                           {number}
@@ -74,9 +89,44 @@ export default function ServicesPage() {
                         </h2>
                       </div>
 
-                      <p className="max-w-2xl text-base leading-7 text-ivory/80 lg:pt-1.5">
-                        {description}
-                      </p>
+                      <div className="flex flex-col gap-5 lg:pt-1.5">
+                        <p className="max-w-2xl text-base leading-7 text-ivory/80">
+                          {description}
+                        </p>
+
+                        {images ? (
+                          <div className="grid gap-4 md:grid-cols-2">
+                            {images.map(({ src, alt }) => (
+                              <div
+                                key={src}
+                                className="overflow-hidden border border-ivory/15 bg-ivory/5"
+                              >
+                                <div className="relative aspect-[4/3] w-full">
+                                  <Image
+                                    src={src}
+                                    alt={alt}
+                                    fill
+                                    sizes="(max-width: 768px) 100vw, 50vw"
+                                    className="object-contain p-3"
+                                  />
+                                </div>
+                              </div>
+                            ))}
+                          </div>
+                        ) : image ? (
+                          <div className="w-full max-w-[28rem] overflow-hidden border border-ivory/15 bg-ivory/5">
+                            <div className="relative aspect-[4/3] w-full">
+                              <Image
+                                src={image}
+                                alt={imageAlt ?? "Service illustration."}
+                                fill
+                                sizes="(max-width: 1024px) 100vw, 28rem"
+                                className="object-contain p-3"
+                              />
+                            </div>
+                          </div>
+                        ) : null}
+                      </div>
                     </div>
                   </li>
                 ))}
