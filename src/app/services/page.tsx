@@ -16,12 +16,31 @@ const serviceCategories = [
     title: "Cosmetic Dentistry",
     description:
       "Thoughtful cosmetic care focused on the appearance and confidence of your smile.",
+    procedures: [
+      "Composite Fillings",
+      "Dental Implants",
+      "Porcelain Crowns",
+      "Porcelain Fixed Bridges",
+      "Porcelain Veneers",
+      "Tooth Whitening",
+      "Zoom",
+    ],
   },
   {
     number: "02",
     title: "Restorations",
     description:
       "Restorative treatment designed to support comfort, function, and long-term oral health.",
+    procedures: [
+      "Amalgam Fillings",
+      "Composite Fillings",
+      "Crowns (Caps)",
+      "Crown Lengthening",
+      "Dental Implants",
+      "Dentures & Partial Dentures",
+      "Fixed Bridges",
+      "Root Canal Therapy",
+    ],
     images: [
       {
         src: "/photos/dental-implant-diagram.gif",
@@ -38,6 +57,7 @@ const serviceCategories = [
     title: "Periodontal Care",
     description:
       "Care focused on supporting healthy gums and the foundation of your smile.",
+    procedures: ["Diagnosis", "Treatment", "Maintenance"],
     image: "/photos/periodontal-disease.jpg",
     imageAlt: "Illustration comparing healthy gums and periodontal disease.",
   },
@@ -46,6 +66,7 @@ const serviceCategories = [
     title: "Preventive Cleaning",
     description:
       "Routine preventive care to help maintain oral health over time.",
+    procedures: ["Dental Exams & Cleaning", "Dental X-Rays"],
     image: "/photos/dental-xray.jpg",
     imageAlt: "Dental X-ray showing a patient’s teeth and supporting oral structures.",
   },
@@ -77,59 +98,74 @@ export default function ServicesPage() {
           <div className="mx-auto max-w-[1400px]">
             <div className="border-t border-ivory/20">
               <ul className="divide-y divide-ivory/20">
-                {serviceCategories.map(({ number, title, description, images, image, imageAlt }) => (
-                  <li key={title} className="py-8 lg:py-10">
-                    <div className="grid gap-6 lg:grid-cols-[12rem_minmax(0,1fr)] lg:items-start lg:gap-10">
-                      <div className="flex items-start gap-4 lg:block">
-                        <span className="text-sm tracking-[0.18em] text-olive-100/70">
-                          {number}
-                        </span>
-                        <h2 className="font-display text-[clamp(2.1rem,4vw,3.2rem)] leading-tight text-ivory">
-                          {title}
-                        </h2>
-                      </div>
+                {serviceCategories.map(
+                  ({ number, title, description, procedures, images, image, imageAlt }) => (
+                    <li key={title} className="py-8 lg:py-10">
+                      <div className="grid gap-6 lg:grid-cols-[14rem_minmax(0,1fr)] lg:items-start lg:gap-8">
+                        <div className="flex items-start gap-4 lg:block lg:pr-2 lg:pt-1.5">
+                          <span className="text-sm tracking-[0.18em] text-olive-100/70">
+                            {number}
+                          </span>
+                          <h2 className="font-display text-[clamp(2.1rem,4vw,3.2rem)] leading-tight text-ivory">
+                            {title}
+                          </h2>
+                        </div>
 
-                      <div className="flex flex-col gap-5 lg:pt-1.5">
-                        <p className="max-w-2xl text-base leading-7 text-ivory/80">
-                          {description}
-                        </p>
+                        <div className="flex min-w-0 flex-col gap-5 lg:pl-4 lg:pt-1.5">
+                          <p className="max-w-2xl text-base leading-7 text-ivory/80">
+                            {description}
+                          </p>
 
-                        {images ? (
-                          <div className="grid gap-4 md:grid-cols-2">
-                            {images.map(({ src, alt }) => (
-                              <div
-                                key={src}
-                                className="overflow-hidden border border-ivory/15 bg-ivory/5"
-                              >
-                                <div className="relative aspect-[4/3] w-full">
-                                  <Image
-                                    src={src}
-                                    alt={alt}
-                                    fill
-                                    sizes="(max-width: 768px) 100vw, 50vw"
-                                    className="object-contain p-3"
-                                  />
+                          {procedures ? (
+                            <ul className="grid max-w-2xl gap-x-8 gap-y-2 text-sm leading-6 text-ivory/80 sm:grid-cols-2">
+                              {procedures.map((procedure) => (
+                                <li
+                                  key={procedure}
+                                  className="relative pl-4 before:absolute before:left-0 before:text-ivory/60 before:content-['•']"
+                                >
+                                  {procedure}
+                                </li>
+                              ))}
+                            </ul>
+                          ) : null}
+
+                          {images ? (
+                            <div className="grid max-w-[40rem] gap-4 md:grid-cols-2">
+                              {images.map(({ src, alt }) => (
+                                <div
+                                  key={src}
+                                  className="min-w-0 overflow-hidden border border-ivory/15 bg-ivory/5"
+                                >
+                                  <div className="relative aspect-[4/3] w-full">
+                                    <Image
+                                      src={src}
+                                      alt={alt}
+                                      fill
+                                      sizes="(max-width: 768px) 100vw, 20rem"
+                                      className="object-contain p-3"
+                                    />
+                                  </div>
                                 </div>
-                              </div>
-                            ))}
-                          </div>
-                        ) : image ? (
-                          <div className="w-full max-w-[28rem] overflow-hidden border border-ivory/15 bg-ivory/5">
-                            <div className="relative aspect-[4/3] w-full">
-                              <Image
-                                src={image}
-                                alt={imageAlt ?? "Service illustration."}
-                                fill
-                                sizes="(max-width: 1024px) 100vw, 28rem"
-                                className="object-contain p-3"
-                              />
+                              ))}
                             </div>
-                          </div>
-                        ) : null}
+                          ) : image ? (
+                            <div className="w-full max-w-[28rem] overflow-hidden border border-ivory/15 bg-ivory/5">
+                              <div className="relative aspect-[4/3] w-full">
+                                <Image
+                                  src={image}
+                                  alt={imageAlt ?? "Service illustration."}
+                                  fill
+                                  sizes="(max-width: 1024px) 100vw, 28rem"
+                                  className="object-contain p-3"
+                                />
+                              </div>
+                            </div>
+                          ) : null}
+                        </div>
                       </div>
-                    </div>
-                  </li>
-                ))}
+                    </li>
+                  )
+                )}
               </ul>
             </div>
           </div>
