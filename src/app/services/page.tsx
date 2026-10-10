@@ -10,41 +10,37 @@ export const metadata: Metadata = {
     "Explore dental services at Blithe Dental in Van Nuys, California, including preventive, restorative, periodontal, and cosmetic care.",
 };
 
+
 const serviceCategories = [
   {
     number: "01",
-    title: "Cosmetic Dentistry",
+    title: "Preventive Care",
     description:
-      "Thoughtful cosmetic care focused on the appearance and confidence of your smile.",
+      "Routine preventive care to help maintain oral health over time.",
     procedures: [
-      "Composite Fillings",
-      "Dental Implants",
-      "Porcelain Crowns",
-      "Porcelain Fixed Bridges",
-      "Porcelain Veneers",
-      "Tooth Whitening",
-      "Zoom",
+      "Digital dental X-rays with reduced radiation exposure",
+      "Comprehensive dental and oral examinations, including extraoral, intraoral, and soft tissue evaluations",
+      "Oral prophylaxis (professional dental cleaning) to remove plaque and tartar",
+      "Fluoride treatments to help strengthen enamel and prevent tooth decay",
+      "Pit and fissure sealants to help protect teeth against cavities",
     ],
   },
   {
     number: "02",
-    title: "Restorations",
+    title: "Restorative Dentistry",
     description:
-      "Restorative treatment designed to support comfort, function, and long-term oral health.",
+      "Restorative treatments designed to support comfort, function, and long-term oral health.",
     procedures: [
-      "Amalgam Fillings",
-      "Composite Fillings",
-      "Crowns (Caps)",
-      "Crown Lengthening",
-      "Dental Implants",
-      "Dentures & Partial Dentures",
-      "Fixed Bridges",
-      "Root Canal Therapy",
+      "Direct fillings, including composite or tooth-colored restorations",
+      "Indirect restorations, including laboratory-fabricated inlays, onlays, and crowns",
+      "Fixed dental bridges and implant-supported crowns",
+      "Partial dentures, including implant-supported or implant-retained options",
+      "Full dentures",
     ],
     images: [
       {
         src: "/photos/dental-implant-diagram.gif",
-        alt: "Dental implant diagram showing a tooth implant in the jaw bone.",
+        alt: "Dental implant diagram showing a tooth implant in the jawbone.",
       },
       {
         src: "/photos/root-canal-therapy.gif",
@@ -52,25 +48,68 @@ const serviceCategories = [
       },
     ],
   },
+  
+  
   {
     number: "03",
-    title: "Periodontal Care",
+    title: "Cosmetic Dentistry",
     description:
-      "Care focused on supporting healthy gums and the foundation of your smile.",
-    procedures: ["Diagnosis", "Treatment", "Maintenance"],
-    image: "/photos/periodontal-disease.jpg",
-    imageAlt: "Illustration comparing healthy gums and periodontal disease.",
+      "Personalized cosmetic treatments designed to enhance the natural appearance of your smile.",
+    procedures: [
+      "Laboratory-fabricated porcelain veneers to improve the shape, color, and appearance of teeth",
+      "Composite veneers using tooth-colored materials to enhance your smile",
+      "In-office teeth whitening with KöR whitening treatments",
+    ],
   },
   {
     number: "04",
-    title: "Preventive Cleaning",
+    title: "Periodontal Care and Maintenance",
     description:
-      "Routine preventive care to help maintain oral health over time.",
-    procedures: ["Dental Exams & Cleaning", "Dental X-Rays"],
-    image: "/photos/dental-xray.jpg",
-    imageAlt: "Dental X-ray showing a patient’s teeth and supporting oral structures.",
+      "Care focused on maintaining healthy gum tissue and supporting long-term periodontal health.",
+    procedures: [
+      "Periodontal maintenance and treatment to support healthy gum tissue",
+      "Application of appropriate medications within periodontal pockets when indicated",
+      "At-home periodontal health kits and personalized guidance to help improve gum health",
+    ],
+    image: "/photos/periodontal-disease.jpg",
+    imageAlt:
+      "Illustration comparing healthy gums and periodontal disease.",
+  },
+  {
+    number: "05",
+    title: "Endodontics",
+    description:
+      "Treatment focused on preserving natural teeth whenever possible.",
+    procedures: [
+      "Root canal therapy to treat infection or damage within a tooth",
+      "Treatment designed to relieve discomfort and help preserve natural teeth",
+    ],
+    image: "/photos/root-canal-therapy.gif",
+    imageAlt:
+      "Root canal therapy diagram showing the structure of a tooth and treatment steps.",
+  },
+  {
+    number: "06",
+    title: "Extractions",
+    description:
+      "Carefully planned tooth extractions when necessary, with an emphasis on patient comfort.",
+    procedures: [
+      "Tooth extractions to address dental problems and help relieve pain",
+      "Gentle, patient-centered care throughout the extraction process",
+    ],
+  },
+  {
+    number: "07",
+    title: "Additional Services",
+    description:
+      "Custom dental appliances designed to protect your teeth and support your oral health.",
+    procedures: [
+      "Custom occlusal night guards to help protect teeth from grinding and clenching",
+      "Dental retainers to help maintain tooth positioning",
+    ],
   },
 ];
+
 
 export default function ServicesPage() {
   return (

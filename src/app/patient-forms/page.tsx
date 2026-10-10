@@ -12,7 +12,7 @@ export const metadata: Metadata = {
 const englishForms = [
   {
     label: "New Patient Information",
-    href: "/forms/New Patient Form 3-2.pdf",
+    href: "/forms/New Patient Form.pdf",
   },
   {
     label: "HIPAA",

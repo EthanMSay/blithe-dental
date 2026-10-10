@@ -73,7 +73,7 @@ export default function ContactPage() {
                       href="mailto:drjade@blithedental.com"
                       className="inline-flex min-h-12 items-center justify-center border border-olive-900 px-5 text-sm font-semibold text-olive-950 transition-colors hover:bg-olive-100 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-olive-900"
                     >
-                      drjade@blithedental.com
+                      staff@blithedental.com
                     </a>
                   </div>
 
@@ -81,7 +81,7 @@ export default function ContactPage() {
                     <p className="text-sm font-medium uppercase tracking-[0.16em] text-stone-600">
                       Fax
                     </p>
-                    <p className="mt-3 text-base text-charcoal/75">(818) 908-1166</p>
+                    <p className="mt-3 text-base text-charcoal/75">(855) 978-1603</p>
                   </div>
 
                   <a
