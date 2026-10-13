@@ -24,6 +24,9 @@ const serviceCategories = [
       "Fluoride treatments to help strengthen enamel and prevent tooth decay",
       "Pit and fissure sealants to help protect teeth against cavities",
     ],
+    image: "/photos/X-ray.jpg",
+    imageAlt:
+      "Dental X-ray showing the structure of a tooth.", 
   },
   {
     number: "02",
@@ -37,19 +40,10 @@ const serviceCategories = [
       "Partial dentures, including implant-supported or implant-retained options",
       "Full dentures",
     ],
-    images: [
-      {
-        src: "/photos/dental-implant-diagram.gif",
-        alt: "Dental implant diagram showing a tooth implant in the jawbone.",
-      },
-      {
-        src: "/photos/root-canal-therapy.gif",
-        alt: "Root canal therapy diagram showing the structure of a tooth and procedure steps.",
-      },
-    ],
+    image: "/photos/dental-implant-diagram.gif",
+    imageAlt:
+      "Dental implant diagram showing a tooth implant in the jawbone.",
   },
-  
-  
   {
     number: "03",
     title: "Cosmetic Dentistry",
@@ -60,6 +54,9 @@ const serviceCategories = [
       "Composite veneers using tooth-colored materials to enhance your smile",
       "In-office teeth whitening with KöR whitening treatments",
     ],
+    image: "/photos/Whitening.jfif",
+    imageAlt:
+      "In-office teeth whitening procedure.", 
   },
   {
     number: "04",
@@ -97,6 +94,9 @@ const serviceCategories = [
       "Tooth extractions to address dental problems and help relieve pain",
       "Gentle, patient-centered care throughout the extraction process",
     ],
+    image: "/photos/Extraction.jfif",
+    imageAlt:
+      "Illustration showing a tooth extraction procedure.", 
   },
   {
     number: "07",
@@ -107,6 +107,9 @@ const serviceCategories = [
       "Custom occlusal night guards to help protect teeth from grinding and clenching",
       "Dental retainers to help maintain tooth positioning",
     ],
+    image: "/photos/Additional.jfif",
+    imageAlt:
+      "Custom dental night guard.", 
   },
 ];
 
