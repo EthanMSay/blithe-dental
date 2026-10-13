@@ -11,7 +11,18 @@ export const metadata: Metadata = {
 };
 
 
-const serviceCategories = [
+
+type ServiceCategory = {
+  number: string;
+  title: string;
+  description: string;
+  procedures: string[];
+  image?: string;
+  imageAlt?: string;
+};
+
+const serviceCategories: ServiceCategory[] = [
+
   {
     number: "01",
     title: "Preventive Care",
@@ -141,7 +152,7 @@ export default function ServicesPage() {
             <div className="border-t border-ivory/20">
               <ul className="divide-y divide-ivory/20">
                 {serviceCategories.map(
-                  ({ number, title, description, procedures, images, image, imageAlt }) => (
+                  ({ number, title, description, procedures, image, imageAlt }) => (
                     <li key={title} className="py-8 lg:py-10">
                       <div className="grid gap-6 lg:grid-cols-[14rem_minmax(0,1fr)] lg:items-start lg:gap-x-[4.5rem] lg:gap-y-10">
                         <div className="flex items-start gap-4 lg:block lg:pr-2 lg:pt-1.5">
@@ -171,26 +182,7 @@ export default function ServicesPage() {
                             </ul>
                           ) : null}
 
-                          {images ? (
-                            <div className="grid w-full max-w-[56rem] gap-4 self-center md:grid-cols-2">
-                              {images.map(({ src, alt }) => (
-                                <div
-                                  key={src}
-                                  className="min-w-0 overflow-hidden border border-ivory/15 bg-ivory/5"
-                                >
-                                  <div className="relative aspect-[4/3] w-full">
-                                    <Image
-                                      src={src}
-                                      alt={alt}
-                                      fill
-                                      sizes="(max-width: 768px) 100vw, 28rem"
-                                      className="object-contain p-3"
-                                    />
-                                  </div>
-                                </div>
-                              ))}
-                            </div>
-                          ) : image ? (
+                          {image ? (
                             <div className="w-full max-w-[46rem] self-center overflow-hidden border border-ivory/15 bg-ivory/5">
                               <div className="relative aspect-[4/3] w-full">
                                 <Image
