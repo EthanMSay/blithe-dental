@@ -20,11 +20,15 @@ const englishForms = [
   },
   {
     label: "Financial Policy",
-    href: "/forms/NEWFINANCIALPOLICY.pdf",
+    href: "/forms/Financial policy.pdf",
   },
   {
-    label: "Informed Consent",
-    href: "/forms/INFORMED CONSENT.pdf",
+    label: "Patient General Consent Form",
+    href: "/forms/Patient_General_Consent_Form_Editable.pdf",
+  },
+  {
+    label: "Cancellation Policy",
+    href: "/forms/Cancellation Policy.pdf",
   },
 ];
 
