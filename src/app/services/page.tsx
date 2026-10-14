@@ -35,7 +35,7 @@ const serviceCategories: ServiceCategory[] = [
       "Fluoride treatments to help strengthen enamel and prevent tooth decay",
       "Pit and fissure sealants to help protect teeth against cavities",
     ],
-    image: "/photos/X-ray.jpg",
+    image: "/photos/fmx.jpg",
     imageAlt:
       "Dental X-ray showing the structure of a tooth.", 
   },
@@ -181,16 +181,28 @@ export default function ServicesPage() {
                               ))}
                             </ul>
                           ) : null}
-
+                                                     
                           {image ? (
-                            <div className="w-full max-w-[46rem] self-center overflow-hidden border border-ivory/15 bg-ivory/5">
-                              <div className="relative aspect-[4/3] w-full">
+                            <div
+                              className={`w-full self-center overflow-hidden border border-ivory/15 bg-ivory/5 ${
+                                number === "01" ? "max-w-[52rem]" : "max-w-[46rem]"
+                              }`}
+                            >
+                              <div
+                                className={`relative w-full ${
+                                  number === "01" ? "aspect-[2.4/1]" : "aspect-[4/3]"
+                                }`}
+                              >
                                 <Image
                                   src={image}
                                   alt={imageAlt ?? "Service illustration."}
                                   fill
-                                  sizes="(max-width: 1024px) 100vw, 46rem"
-                                  className="object-contain p-3"
+                                  sizes="(max-width: 1024px) 100vw, 52rem"
+                                  className={
+                                    number === "01"
+                                      ? "object-contain p-2"
+                                      : "object-contain p-3"
+                                  }
                                 />
                               </div>
                             </div>
