@@ -35,11 +35,11 @@ const englishForms = [
 const spanishForms = [
   {
     label: "Formulario de Paciente Nuevo",
-    href: "/forms/NEWPTFORMSPANISH.pdf",
+    href: "/forms/New Patient Form Spanish.pdf",
   },
   {
     label: "HIPAA",
-    href: "/forms/HIPAA - SPANISH.pdf",
+    href: "/forms/HIPAA-SPANISH.pdf",
   },
   {
     label: "Política Financiera",

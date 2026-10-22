@@ -1,3 +1,4 @@
+import Image from "next/image";
 import type { Metadata } from "next";
 import Link from "next/link";
 
@@ -17,23 +18,16 @@ export default function AboutPage() {
       <main className="flex-1 bg-ivory">
         <section className="mx-auto max-w-[1400px] px-6 py-16 sm:py-20 lg:px-10 lg:py-24">
           <div className="grid gap-12 lg:grid-cols-[0.95fr_1.05fr] lg:items-center">
-            <div
-              aria-label="Dr. Ong portrait placeholder"
-              className="relative min-h-[24rem] overflow-hidden bg-stone-200 sm:min-h-[30rem] lg:min-h-[38rem]"
-            >
-              <div aria-hidden="true" className="absolute inset-5 border border-ivory sm:inset-8" />
-              <div aria-hidden="true" className="absolute left-1/2 top-1/2 h-52 w-52 -translate-x-1/2 -translate-y-1/2 border border-olive-800/35 sm:h-72 sm:w-72" />
-              <div aria-hidden="true" className="absolute left-1/2 top-1/2 h-36 w-36 -translate-x-1/2 -translate-y-1/2 border border-ivory sm:h-52 sm:w-52" />
-
-              <div className="absolute left-8 top-8 border border-olive-900/55 px-3 py-2 text-[0.6rem] font-semibold uppercase tracking-[0.22em] text-olive-950">
-                DR. ONG PORTRAIT
-              </div>
-
-              <div className="absolute bottom-8 left-8 border-l-2 border-olive-800 pl-4 sm:bottom-12 sm:left-12">
-                <p className="text-xs font-semibold uppercase tracking-[0.16em] text-stone-600">
-                  Photography coming soon
-                </p>
-              </div>
+            <div className="relative mx-auto w-full max-w-[400px] aspect-[376/564] overflow-hidden rounded-2xl">
+              <Image
+                src="/photos/blithe-portrait.jpg"
+                alt="Dr. Jade T. Ong"
+                fill
+                priority
+                sizes="(max-width: 768px) 100vw, 400px"
+                className="object-cover"
+              />
+              <div aria-hidden="true" className="pointer-events-none absolute inset-5 border border-ivory/70 sm:inset-8" />
             </div>
 
             <div className="max-w-xl">

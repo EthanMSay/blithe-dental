@@ -1,3 +1,4 @@
+import Image from "next/image";
 import { Header } from "@/components/Header";
 
 export default function Home() {
@@ -36,13 +37,16 @@ export default function Home() {
               </p>
           </div>
 
-          <div className="animate-rise relative min-h-[24rem] overflow-hidden bg-stone-200 sm:min-h-[32rem] lg:min-h-[39rem]" aria-label="Future practice photography placeholder">
-            <div className="absolute inset-5 border border-ivory/70 sm:inset-8" />
-            <div className="absolute inset-0 bg-[linear-gradient(125deg,transparent_0%,transparent_48%,rgba(247,244,236,0.22)_48%,rgba(247,244,236,0.22)_49%,transparent_49%),linear-gradient(35deg,transparent_0%,transparent_63%,rgba(54,70,43,0.12)_63%,rgba(54,70,43,0.12)_64%,transparent_64%)]" />
-            <div className="absolute bottom-8 left-8 max-w-[13rem] border-l-2 border-olive-800 pl-4 sm:bottom-12 sm:left-12">
-              <p className="font-display text-2xl leading-tight text-olive-950">A softer approach to your smile.</p>
-              <p className="mt-3 text-xs uppercase tracking-[0.16em] text-stone-600">Practice photography coming soon</p>
-            </div>
+          <div className="animate-rise relative min-h-[20rem] overflow-hidden rounded-2xl bg-stone-200 sm:min-h-[26rem] lg:min-h-[30rem]">
+            <Image
+              src="/photos/blithe-room.jpg"
+              alt="Blithe Dental treatment room"
+              fill
+              priority
+              sizes="(max-width: 1024px) 100vw, 55vw"
+              className="object-cover object-center"
+            />
+            <div aria-hidden="true" className="pointer-events-none absolute inset-5 border border-ivory/70 sm:inset-8" />
           </div>
         </section>
 
@@ -51,53 +55,44 @@ export default function Home() {
           className="bg-olive-900 px-6 py-20 sm:py-24 lg:px-10 lg:py-28"
         >
           <div className="mx-auto grid max-w-[1400px] items-center gap-14 lg:grid-cols-[1.1fr_0.9fr] lg:gap-24">
-            {/* Dr. Ong image */}
-            <div
-              aria-hidden="true"
-              className="relative min-h-[26rem] overflow-hidden bg-stone-200 sm:min-h-[34rem] lg:min-h-[39rem] lg:-translate-y-4"
-            >
-              <div className="absolute inset-5 border border-ivory sm:inset-8" />
-
-              <div className="absolute left-1/2 top-1/2 h-56 w-56 -translate-x-1/2 -translate-y-1/2 border border-olive-800/35 sm:h-72 sm:w-72" />
-
-              <div className="absolute left-1/2 top-1/2 h-40 w-40 -translate-x-1/2 -translate-y-1/2 border border-ivory sm:h-52 sm:w-52" />
-
-              <div className="absolute bottom-8 left-8 border-l-2 border-olive-800 pl-4 sm:bottom-12 sm:left-12">
-                <p className="text-xs font-semibold uppercase tracking-[0.2em] text-stone-600">
-                  Dr. Ong portrait
-                </p>
-
-                <p className="mt-2 font-display text-2xl text-olive-950">
-                  Photography coming soon
-                </p>
-              </div>
+            {/* Blithe Dental team image */}
+            <div className="relative min-h-[20rem] overflow-hidden rounded-2xl bg-stone-200 sm:min-h-[26rem] lg:min-h-[30rem]">
+              <Image
+                src="/photos/blithe-group.jpg"
+                alt="The Blithe Dental team"
+                fill
+                sizes="(max-width: 1024px) 100vw, 55vw"
+                className="object-cover object-center"
+              />
+              <div aria-hidden="true" className="pointer-events-none absolute inset-5 border border-ivory/70 sm:inset-8" />
             </div>
 
-            {/* Dr. Ong content */}
+            {/* Blithe Dental team content */}
             <div className="max-w-xl lg:pl-4">
               <p className="mb-6 text-xs font-semibold uppercase tracking-[0.24em] text-olive-100/75">
-                Meet Dr. Jade T. Ong
+                Meet the Blithe Dental Team
               </p>
 
               <h2
                 id="doctor-heading"
                 className="font-display text-[clamp(2.75rem,5vw,4.75rem)] leading-[0.98] text-ivory"
               >
-                Personal care starts with listening.
+                A welcoming team, dedicated to your care.
               </h2>
 
               <p className="mt-7 max-w-lg text-lg leading-8 text-ivory/75">
-                Dr. Jade T. Ong believes dental care should feel comfortable,
-                personal, and welcoming. At Blithe Dental, thoughtful communication
-                and a gentle approach help shape an unhurried experience from the
-                moment you arrive.
+                At Blithe Dental, we believe a comfortable dental experience
+                begins with the people who care for you. Our team is committed
+                to creating a welcoming environment where every patient
+                receives thoughtful attention, clear communication, and
+                personalized care.
               </p>
 
               <a
                 href="/about"
                 className="mt-9 inline-flex min-h-11 items-center border-b border-ivory pb-2 text-sm font-semibold text-ivory transition-colors hover:border-olive-100 hover:text-olive-100 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-ivory"
               >
-                Meet Dr. Ong
+                Get to Know Us
               </a>
             </div>
           </div>
@@ -108,16 +103,15 @@ export default function Home() {
           className="bg-ivory px-6 py-16 sm:py-20 lg:px-10 lg:py-24"
         >
           <div className="mx-auto grid max-w-[1400px] items-center gap-14 lg:grid-cols-[1.25fr_0.75fr] lg:gap-24">
-            <div
-              aria-hidden="true"
-              className="relative min-h-[20rem] overflow-hidden bg-stone-200 sm:min-h-[28rem] lg:min-h-[34rem]"
-            >
-              <div className="absolute inset-5 border border-ivory sm:inset-8" />
-              <div className="absolute inset-0 bg-[linear-gradient(90deg,transparent_0%,transparent_49%,rgba(54,70,43,0.1)_49%,rgba(54,70,43,0.1)_50%,transparent_50%),linear-gradient(0deg,transparent_0%,transparent_68%,rgba(247,244,236,0.35)_68%,rgba(247,244,236,0.35)_69%,transparent_69%)]" />
-              <div className="absolute bottom-8 left-8 border-l-2 border-olive-800 pl-4 sm:bottom-12 sm:left-12">
-                <p className="text-xs font-semibold uppercase tracking-[0.2em] text-stone-600">Blithe Dental office</p>
-                <p className="mt-2 font-display text-2xl text-olive-950">Photography coming soon</p>
-              </div>
+            <div className="relative min-h-[18rem] overflow-hidden rounded-2xl bg-stone-200 sm:min-h-[24rem] lg:min-h-[28rem]">
+              <Image
+                src="/photos/blithe-office.jpg"
+                alt="Blithe Dental waiting room"
+                fill
+                sizes="(max-width: 1024px) 100vw, 60vw"
+                className="object-cover object-center"
+              />
+              <div aria-hidden="true" className="pointer-events-none absolute inset-5 border border-ivory/70 sm:inset-8" />
             </div>
 
             <div className="max-w-xl">
