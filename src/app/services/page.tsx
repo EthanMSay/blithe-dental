@@ -65,9 +65,9 @@ const serviceCategories: ServiceCategory[] = [
       "Composite veneers using tooth-colored materials to enhance your smile",
       "In-office teeth whitening with KöR whitening treatments",
     ],
-    image: "/photos/Whitening.jfif",
+    image: "/photos/veneer.jpg",
     imageAlt:
-      "In-office teeth whitening procedure.", 
+      "Enamel preparation for porcelain veneers.", 
   },
   {
     number: "04",
@@ -105,9 +105,9 @@ const serviceCategories: ServiceCategory[] = [
       "Tooth extractions to address dental problems and help relieve pain",
       "Gentle, patient-centered care throughout the extraction process",
     ],
-    image: "/photos/Extraction.jfif",
+    image: "/photos/extraction.png",
     imageAlt:
-      "Illustration showing a tooth extraction procedure.", 
+      "A tooth extraction procedure.", 
   },
   {
     number: "07",
@@ -118,7 +118,7 @@ const serviceCategories: ServiceCategory[] = [
       "Custom occlusal night guards to help protect teeth from grinding and clenching",
       "Dental retainers to help maintain tooth positioning",
     ],
-    image: "/photos/Additional.jfif",
+    image: "/photos/nightguard.jpg",
     imageAlt:
       "Custom dental night guard.", 
   },
