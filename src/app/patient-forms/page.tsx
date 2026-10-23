@@ -24,7 +24,7 @@ const englishForms = [
   },
   {
     label: "Patient General Consent Form",
-    href: "/forms/Patient_General_Consent_Form_Editable.pdf",
+    href: "/forms/Patient General Consent Form.pdf",
   },
   {
     label: "Cancellation Policy",
@@ -43,11 +43,15 @@ const spanishForms = [
   },
   {
     label: "Política Financiera",
-    href: "/forms/FINANCIAL POLICY SPANISH 1.pdf",
+    href: "/forms/Financial Policy - Spanish.pdf",
   },
   {
     label: "Consentimiento Informado",
-    href: "/forms/CONSENTIMIENTO INFORMADO PACIENTE.pdf",
+    href: "/forms/Patient General Consent Form Spanish.pdf",
+  },
+  {
+    label: "Política de Cancelación",
+    href: "/forms/Cancellation Policy Spanish.pdf",
   },
 ];
 
