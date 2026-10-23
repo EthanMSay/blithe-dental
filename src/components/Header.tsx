@@ -30,7 +30,7 @@ export function Header() {
       <div className="mx-auto flex max-w-7xl items-center justify-between px-6 py-5 lg:px-10">
         <Link href="/" className="group flex items-center gap-3" aria-label="Jade T. Ong, DDS home">
           <Image
-            src="/photos/jto-logo.png"
+            src="/photos/jto-logo-header.png"
             alt="Jade T. Ong, DDS logo"
             width={40}
             height={40}
