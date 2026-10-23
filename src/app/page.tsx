@@ -58,7 +58,7 @@ export default function Home() {
             {/* Blithe Dental team image */}
             <div className="relative min-h-[20rem] overflow-hidden rounded-2xl bg-stone-200 sm:min-h-[26rem] lg:min-h-[30rem]">
               <Image
-                src="/photos/blithe-group.jpg"
+                src="/photos/blithe-group-1.png"
                 alt="The Blithe Dental team"
                 fill
                 sizes="(max-width: 1024px) 100vw, 55vw"
