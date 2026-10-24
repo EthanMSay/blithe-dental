@@ -1,22 +1,47 @@
 import Image from "next/image";
 import { Header } from "@/components/Header";
+import {
+  ReviewsCarousel,
+  type PatientReview,
+} from "@/components/ReviewsCarousel";
 
-const patientReviews = [
+const patientReviews: PatientReview[] = [
   {
-    name: "Suzanne Weimer",
+    name: "Suzanne W.",
     rating: 5,
+    source: "Google",
     text: "I can't say enough about Dr.Ong & her staff. From the moment I walked in I felt welcome. For all the work that was done & still needs to be done, I kept waiting for the pain to hit. It never did! She is so gentle, her staff so comforting, i highly recommend her.",
   },
   {
-    name: "Christian Villatoro",
+    name: "Chris E.",
     rating: 5,
+    source: "Yelp",
+    text: "Have been going for 15 years and have recommended Dr Ong to so many friends.... her dental cleanings are unmatched - I feel like my life has been reset after a cleaning. I already go 4 times a year and honestly wish I could go more... I look forward to each visit! She's extremely kind, gentle and thorough. Grateful she's my dentist.",
+  },
+  {
+    name: "Christian V.",
+    rating: 5,
+    source: "Google",
     text: "Dr. Ong is one of the most compassionate dentists I’ve ever been to. I needed several cavities filled, and she and her assistant made sure I was comfortable throughout the entire process. I also grind my teeth and had noticed a hole on one of my tooth cusps. Dr. Ong took care of it without hesitation. The entire staff is so welcoming, and I’m truly grateful I found this place!",
   },
   {
-    name: "Steve Davis",
+    name: "C M.",
     rating: 5,
+    source: "Yelp",
+    text: "Dr Jade Ong has been our dentist since my daughter was 5 yrs old. She's already 29 and kept Dr Ong as our dentist up to now. She's an amazing dentist with a gentle touch. Her staff is so amazing. I love Ms Kang as well. She always have a big smile for you and make you feel so welcomed in their clinic. They treat you lime family and not as clients/patients. Highly recommended clinic, highly recommended dentist, and highly recommended treatment above par. Thank you Dr Ong and staff !!!",
+  },
+  {
+    name: "Steve D.",
+    rating: 5,
+    source: "Google",
     text: "Jade is not only our dentist. she became our family and friend. Both my wife and i go to her and absolutely love her, trust her and she is soo good at what she does that is shows in her professional art as a dentist. Her office and staff are also so friendly and professorial, it just makes the whole process so much easier. Thank you Jade and Staff!!!",
   },
+  {
+    name: "Lucifer ..",
+    rating: 5,
+    source: "Yelp",
+    text: "Everything is great here with Mrs. Jade Ong. She's been my dentist for about 15 years, as well. Always top care quality and the office experience is nice and friendly.",
+  }
 ];
 
 export default function Home() {
@@ -76,7 +101,7 @@ export default function Home() {
             {/* Blithe Dental team image */}
             <div className="relative min-h-[20rem] overflow-hidden rounded-2xl bg-stone-200 sm:min-h-[26rem] lg:min-h-[30rem]">
               <Image
-                src="/photos/blithe-group-1.png"
+                src="/photos/blithe-group.jpg"
                 alt="The Blithe Dental team"
                 fill
                 sizes="(max-width: 1024px) 100vw, 55vw"
@@ -151,7 +176,7 @@ export default function Home() {
                 <li>A gentle approach</li>
               </ul>
               <a
-                href="/about"
+                href="/contact"
                 className="mt-9 inline-flex min-h-11 items-center border-b border-olive-900 pb-2 text-sm font-semibold text-olive-950 transition-colors hover:border-olive-700 hover:text-olive-700 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-olive-900"
               >
                 Visit Our Office
@@ -160,57 +185,7 @@ export default function Home() {
           </div>
         </section>
 
-        <section className="bg-ivory px-6 py-20 lg:px-10 lg:py-28">
-          <div className="mx-auto max-w-[1400px]">
-            <div className="mb-12 text-center">
-              <p className="mb-4 text-xs uppercase tracking-[0.2em] text-olive-900/60">
-                Kind Words From Our Patients
-              </p>
-
-              <h2 className="font-serif text-3xl leading-tight text-olive-900 sm:text-4xl lg:text-5xl">
-                Thoughtful care, shared experiences.
-              </h2>
-            </div>
-
-            <div className="grid gap-6 md:grid-cols-3">
-              {patientReviews.map((review, index) => (
-                <div
-                  key={index}
-                  className="flex flex-col rounded-2xl border border-olive-900/15 p-8"
-                >
-                  <div
-                    className="mb-5 text-lg tracking-[0.15em] text-[#B49A67]"
-                    aria-label={`${review.rating} out of 5 stars`}
-                  >
-                    {"★".repeat(review.rating)}
-                  </div>
-
-                  <p className="mb-8 flex-1 leading-7 text-olive-900/80">
-                    &ldquo;{review.text}&rdquo;
-                  </p>
-
-                  <p className="text-sm font-medium text-olive-900">
-                    {review.name}
-                  </p>
-                </div>
-              ))}
-            </div>
-
-            <p className="mt-6 text-center text-xs tracking-wide text-olive-900/60">
-              Patient reviews from Google
-            </p>
-
-            <div className="mt-12 text-center">
-              <a
-                href="https://www.google.com/maps/search/?api=1&query=Jade+T+Ong+DDS+15243+Vanowen+St+Van+Nuys+CA"                target="_blank"
-                rel="noopener noreferrer"
-                className="inline-block border border-olive-900 px-7 py-3 text-sm font-medium text-olive-900 transition-colors hover:bg-olive-900 hover:text-ivory"
-              >
-                Read More Reviews on Google ↗
-              </a>
-            </div>
-          </div>
-        </section>
+        <ReviewsCarousel reviews={patientReviews} />
 
         <section
           aria-labelledby="visit-heading"

@@ -1,6 +1,9 @@
 import Image from "next/image";
 import Link from "next/link";
 
+const patientPortalUrl =
+  "https://ong.identalcloud.com/JadeOngDDS/Patient/_practice/1/Welcome";
+
 const navigation = [
   { label: "About", href: "/about" },
   { label: "Services", href: "/services" },
@@ -12,14 +15,27 @@ function NavigationLinks() {
   return (
     <>
       {navigation.map((item) => (
-        <a
+        <Link
           key={item.href}
           href={item.href}
           className="text-sm font-medium tracking-[0.02em] text-olive-950 transition-colors hover:text-olive-700"
         >
           {item.label}
-        </a>
+        </Link>
       ))}
+
+      <a
+        href={patientPortalUrl}
+        target="_blank"
+        rel="noopener noreferrer"
+        className="inline-flex min-h-10 items-center justify-center whitespace-nowrap rounded-lg bg-olive-900 px-5 py-2.5 text-sm font-medium tracking-[0.02em] text-ivory transition-colors hover:bg-olive-800 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-olive-900"
+        aria-label="Patient Portal (opens in a new tab)"
+      >
+        Patient Portal
+        <span aria-hidden="true" className="ml-2">
+          ↗
+        </span>
+      </a>
     </>
   );
 }

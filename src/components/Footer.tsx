@@ -6,6 +6,11 @@ const navigation = [
   { label: "Services", href: "/services" },
   { label: "Patient Forms", href: "/patient-forms" },
   { label: "Contact", href: "/contact" },
+  {
+    label: "Patient Portal ↗",
+    href: "https://ong.identalcloud.com/JadeOngDDS/Patient/_practice/1/Welcome",
+    external: true,
+  },
 ];
 
 export function Footer() {
@@ -41,12 +46,24 @@ export function Footer() {
           <ul className="grid gap-3 sm:grid-cols-2 sm:gap-x-10 sm:gap-y-4">
             {navigation.map((item) => (
               <li key={item.href}>
-                <Link
-                  href={item.href}
-                  className="text-sm text-ivory/80 transition-colors hover:text-ivory focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-ivory"
-                >
-                  {item.label}
-                </Link>
+                {item.external ? (
+                  <a
+                    href={item.href}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="text-sm text-ivory/80 transition-colors hover:text-ivory focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-ivory"
+                    aria-label="Patient Portal (opens in a new tab)"
+                  >
+                    {item.label}
+                  </a>
+                ) : (
+                  <Link
+                    href={item.href}
+                    className="text-sm text-ivory/80 transition-colors hover:text-ivory focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-ivory"
+                  >
+                    {item.label}
+                  </Link>
+                )}
               </li>
             ))}
           </ul>
