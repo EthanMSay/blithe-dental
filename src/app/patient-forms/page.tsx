@@ -70,9 +70,25 @@ export default function PatientFormsPage() {
               Everything you need before your visit.
             </h1>
             <p className="mt-8 max-w-2xl text-lg leading-8 text-charcoal/75">
-              Patients can download and complete the available forms before their
-              visit.
+              Patients can register online through our secure patient portal or
+              download and complete the available forms before their visit.
             </p>
+
+            <div className="mt-8 flex flex-col items-start gap-3">
+              <a
+                href="https://ong.identalcloud.com/JadeOngDDS/Patient/_practice/1/Registration"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex min-h-12 items-center justify-center gap-2 rounded-md bg-olive-900 px-6 py-3 text-sm font-semibold text-ivory transition-colors hover:bg-olive-800 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-olive-900"
+              >
+                Register Online
+                <span aria-hidden="true">↗</span>
+              </a>
+
+              <p className="text-sm leading-6 text-charcoal/65">
+                Complete your patient registration securely through iDentalSoft.
+              </p>
+            </div>
           </div>
         </section>
 
@@ -97,9 +113,11 @@ export default function PatientFormsPage() {
 
                       <a
                         href={href}
+                        target="_blank"
+                        rel="noopener noreferrer"
                         className="inline-flex min-h-11 items-center justify-center border border-ivory/60 px-4 text-sm font-semibold text-ivory transition-colors hover:bg-ivory/10 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-ivory"
                       >
-                        Download PDF
+                        View PDF ↗
                       </a>
                     </div>
                   </li>
@@ -131,9 +149,11 @@ export default function PatientFormsPage() {
 
                         <a
                           href={href}
+                          target="_blank"
+                          rel="noopener noreferrer"
                           className="inline-flex min-h-11 items-center justify-center border border-olive-900 px-4 text-sm font-semibold text-olive-950 transition-colors hover:bg-olive-100 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-olive-900"
                         >
-                          Descargar PDF
+                          Ver PDF ↗
                         </a>
                       </div>
                     </li>
