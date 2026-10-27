@@ -4,6 +4,7 @@ import {
   ReviewsCarousel,
   type PatientReview,
 } from "@/components/ReviewsCarousel";
+import { getGoogleReviews } from "@/lib/googleReviews";
 
 const patientReviews: PatientReview[] = [
   {
@@ -44,12 +45,42 @@ const patientReviews: PatientReview[] = [
   }
 ];
 
-export default function Home() {
+export default async function Home() {
+  const googleReviews = await getGoogleReviews();
+
+  const fallbackGoogleReviews = patientReviews.filter(
+    (review) => review.source === "Google"
+  );
+
+  const yelpReviews = patientReviews.filter(
+    (review) => review.source === "Yelp"
+  );
+
+  const displayedGoogleReviews =
+    googleReviews.length > 0 ? googleReviews : fallbackGoogleReviews;
+
+  const displayedReviews: PatientReview[] = [];
+
+  const maxLength = Math.max(
+    displayedGoogleReviews.length,
+    yelpReviews.length
+  );
+
+  for (let i = 0; i < maxLength; i++) {
+    if (displayedGoogleReviews[i]) {
+      displayedReviews.push(displayedGoogleReviews[i]);
+    }
+
+    if (yelpReviews[i]) {
+      displayedReviews.push(yelpReviews[i]);
+    }
+  }
+
   return (
     <div className="flex min-h-screen flex-col">
       <Header />
       <main className="flex flex-1 flex-col">
-        <section className="mx-auto grid w-full max-w-[1400px] items-center gap-14 px-6 py-16 sm:py-20 lg:grid-cols-[1fr_1.1fr] lg:gap-20 lg:px-10 lg:py-24">
+        <section className="mx-auto grid w-full max-w-[1500px] items-center gap-12 px-6 py-16 sm:py-20 lg:grid-cols-[0.85fr_1.3fr] lg:gap-12 lg:px-10 lg:py-24">          
           <div className="animate-rise max-w-2xl">
             <p className="mb-7 text-xs font-semibold uppercase tracking-[0.24em] text-stone-600">
               Welcome to Blithe Dental
@@ -62,10 +93,12 @@ export default function Home() {
             </p>
             <div className="mt-10 flex flex-col gap-3 sm:flex-row sm:items-center">
               <a
-                href="/contact"
-                className="inline-flex min-h-12 items-center justify-center bg-olive-900 px-6 text-sm font-semibold text-ivory transition-colors hover:bg-olive-800 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-olive-900"
+                href="https://ong.identalcloud.com/JadeOngDDS/Patient/_practice/1/Appointment"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex min-h-12 items-center justify-center rounded-md bg-olive-900 px-6 py-3 text-sm font-semibold text-ivory transition-colors hover:bg-olive-950"
               >
-                Request an Appointment
+                Request an Appointment ↗
               </a>
               <a
                 href="/contact"
@@ -80,7 +113,7 @@ export default function Home() {
               </p>
           </div>
 
-          <div className="animate-rise relative min-h-[20rem] overflow-hidden rounded-2xl bg-stone-200 sm:min-h-[26rem] lg:min-h-[30rem]">
+          <div className="animate-rise relative aspect-[16/10] overflow-hidden rounded-2xl bg-stone-200">
             <Image
               src="/photos/blithe-room.jpg"
               alt="Blithe Dental treatment room"
@@ -97,7 +130,7 @@ export default function Home() {
           aria-labelledby="doctor-heading"
           className="bg-olive-900 px-6 py-20 sm:py-24 lg:px-10 lg:py-28"
         >
-          <div className="mx-auto grid max-w-[1400px] items-center gap-14 lg:grid-cols-[1.1fr_0.9fr] lg:gap-24">
+          <div className="mx-auto grid max-w-[1400px] items-center gap-14 lg:grid-cols-[1.4fr_0.9fr] lg:gap-16">            
             {/* Blithe Dental team image */}
             <div className="relative min-h-[20rem] overflow-hidden rounded-2xl bg-stone-200 sm:min-h-[26rem] lg:min-h-[30rem]">
               <Image
@@ -145,8 +178,8 @@ export default function Home() {
           aria-labelledby="experience-detail-heading"
           className="bg-ivory px-6 py-16 sm:py-20 lg:px-10 lg:py-24"
         >
-          <div className="mx-auto grid max-w-[1400px] items-center gap-14 lg:grid-cols-[1.25fr_0.75fr] lg:gap-24">
-            <div className="relative min-h-[18rem] overflow-hidden rounded-2xl bg-stone-200 sm:min-h-[24rem] lg:min-h-[28rem]">
+          <div className="mx-auto grid max-w-[1400px] items-center gap-14 lg:grid-cols-[1.4fr_0.9fr] lg:gap-16">            
+            <div className="relative aspect-[16/10] overflow-hidden rounded-2xl bg-stone-200">              
               <Image
                 src="/photos/blithe-office.jpg"
                 alt="Blithe Dental waiting room"
@@ -185,7 +218,7 @@ export default function Home() {
           </div>
         </section>
 
-        <ReviewsCarousel reviews={patientReviews} />
+        <ReviewsCarousel reviews={displayedReviews} />
 
         <section
           aria-labelledby="visit-heading"
@@ -203,10 +236,12 @@ export default function Home() {
             </div>
             <div className="flex flex-col gap-3 sm:flex-row md:flex-col lg:flex-row">
               <a
-                href="/contact"
-                className="inline-flex min-h-11 items-center justify-center bg-olive-900 px-5 text-sm font-semibold text-ivory transition-colors hover:bg-olive-800 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-olive-900"
+                href="https://ong.identalcloud.com/JadeOngDDS/Patient/_practice/1/Appointment"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex min-h-12 items-center justify-center rounded-md bg-olive-900 px-6 py-3 text-sm font-semibold text-ivory transition-colors hover:bg-olive-950"
               >
-                Request an Appointment
+                Request an Appointment ↗
               </a>
               <a
                 href="/contact"

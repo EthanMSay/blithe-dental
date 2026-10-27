@@ -39,6 +39,7 @@ export function Footer() {
           <p className="text-sm leading-6 text-ivory/70">
             <span className="block">15243 Vanowen Street, Suite 404</span>
             <span className="block">Van Nuys, CA 91405</span>
+            <span className="block">(818) 908-1175</span>
           </p>
         </div>
 

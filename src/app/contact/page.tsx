@@ -62,19 +62,34 @@ export default function ContactPage() {
                     </p>
                   </div>
 
-                  <div className="flex flex-col gap-3 sm:flex-row lg:flex-col">
-                    <a
-                      href="tel:+18189081175"
-                      className="inline-flex min-h-12 items-center justify-center bg-olive-900 px-5 text-sm font-semibold text-ivory transition-colors hover:bg-olive-800 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-olive-900"
-                    >
-                      (818) 908-1175
-                    </a>
-                    <a
-                      href="mailto:drjade@blithedental.com"
-                      className="inline-flex min-h-12 items-center justify-center border border-olive-900 px-5 text-sm font-semibold text-olive-950 transition-colors hover:bg-olive-100 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-olive-900"
-                    >
-                      staff@blithedental.com
-                    </a>
+                  <div className="grid gap-5">
+                    {/* Phone */}
+                    <div>
+                      <p className="mb-2 text-sm font-medium uppercase tracking-[0.16em] text-stone-600">
+                        Phone
+                      </p>
+                      <a
+                        href="tel:+18189081175"
+                        className="inline-flex min-h-12 w-full items-center justify-center gap-3 bg-olive-900 px-5 py-3 text-base font-semibold text-ivory transition-colors hover:bg-olive-800 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-olive-900"
+                      >
+                        <span aria-hidden="true">☎</span>
+                        (818) 908-1175
+                      </a>
+                    </div>
+
+                    {/* Email */}
+                    <div>
+                      <p className="mb-2 text-sm font-medium uppercase tracking-[0.16em] text-stone-600">
+                        Email
+                      </p>
+                      <a
+                        href="mailto:staff@blithedental.com"
+                        className="inline-flex min-h-12 w-full items-center justify-center gap-3 border border-olive-900 px-5 py-3 text-base font-semibold text-olive-950 transition-colors hover:bg-olive-100 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-olive-900"
+                      >
+                        <span aria-hidden="true">✉</span>
+                        staff@blithedental.com
+                      </a>
+                    </div>
                   </div>
 
                   <div className="border-t border-stone-300 pt-6">
