@@ -22,9 +22,9 @@ export function Footer() {
             <Image
               src="/photos/jto-logo-footer.png"
               alt="Jade T. Ong, DDS logo"
-              width={48}
+              width={53}
               height={48}
-              className="h-12 w-auto opacity-90"
+              className="opacity-90"
             />
             <Link
               href="/"

@@ -48,9 +48,9 @@ export function Header() {
           <Image
             src="/photos/jto-logo-header.png"
             alt="Jade T. Ong, DDS logo"
-            width={40}
+            width={44}
             height={40}
-            className="h-10 w-auto shrink-0"
+            className="shrink-0"
           />
           <span className="flex flex-col">
             <span className="font-display text-[1.45rem] leading-none text-olive-950 transition-colors group-hover:text-olive-700">
