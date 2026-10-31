@@ -80,18 +80,46 @@ export default async function Home() {
     <div className="flex min-h-screen flex-col">
       <Header />
       <main className="flex flex-1 flex-col">
-        <section className="mx-auto grid w-full max-w-[1500px] items-center gap-12 px-6 py-16 sm:py-20 lg:grid-cols-[0.85fr_1.3fr] lg:gap-12 lg:px-10 lg:py-24">          
-          <div className="animate-rise max-w-2xl">
-            <p className="mb-7 text-xs font-semibold uppercase tracking-[0.24em] text-stone-600">
-              Welcome to Blithe Dental
-            </p>
-            <h1 className="max-w-[13ch] font-display text-[clamp(3.5rem,6vw,5.75rem)] leading-[0.94] text-olive-950">
-              Dentistry with a gentle touch.
+        <section className="bg-ivory px-4 pt-6 pb-8 sm:px-8 lg:px-12">
+
+          {/* Hero image */}
+          <div className="relative mx-auto h-[80vh] min-h-[650px] w-full max-w-[1600px] overflow-hidden rounded-2xl">
+            <Image
+              src="/photos/blithe-title.jpg"
+              alt="Blithe Dental office"
+              fill
+              priority
+              sizes="100vw"
+              className="object-cover object-center"
+              style={{
+                transform: "translateX(3%) scale(1.06)",
+              }}
+            />
+    
+            {/* Centered welcome heading inside image */}
+            <div className="absolute inset-x-0 top-8 z-10 px-6 text-center sm:top-10 lg:top-12">
+              <p className="font-display text-[clamp(2rem,4vw,4rem)] leading-tight text-white drop-shadow-[0_2px_8px_rgba(0,0,0,0.7)]">
+                {"\u00A0"}{"\u00A0"}Welcome to Blithe Dental
+              </p>
+            </div>
+          </div>
+
+          {/* Text underneath image */}
+          <div className="animate-rise mx-auto mt-8 max-w-4xl text-center">
+
+            <h1 className="font-display text-[clamp(2rem,3.5vw,3.5rem)] leading-[1.15] text-olive-950">
+              A more personal approach to dental care
             </h1>
-            <p className="mt-8 max-w-lg text-[1.125rem] leading-8 text-charcoal/75">
-              Personalized dental care in a calm, welcoming setting, with time and attention given to each patient.
+
+
+            <p className="mx-auto mt-7 max-w-2xl text-lg leading-8 text-charcoal/75">
+              Personalized dental care in a calm, welcoming setting,
+              with time and attention given to each patient.
             </p>
-            <div className="mt-10 flex flex-col gap-3 sm:flex-row sm:items-center">
+
+            {/* Appointment buttons */}
+            <div className="mt-9 flex flex-col items-center justify-center gap-3 sm:flex-row">
+
               <a
                 href="https://ong.identalcloud.com/JadeOngDDS/Patient/_practice/1/Appointment"
                 target="_blank"
@@ -100,29 +128,26 @@ export default async function Home() {
               >
                 Request an Appointment ↗
               </a>
+
               <a
                 href="/contact"
-                className="inline-flex min-h-12 items-center justify-center border border-olive-900 px-6 text-sm font-semibold text-olive-950 transition-colors hover:bg-olive-100 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-olive-900"
+                className="inline-flex min-h-12 items-center justify-center rounded-md border border-olive-900 px-6 text-sm font-semibold text-olive-950 transition-colors hover:bg-olive-100"
               >
                 Call Our Office
               </a>
-            </div>
-              <p className="mt-12 text-sm font-medium leading-6 tracking-[0.08em] text-stone-600">
-                <span className="block">15243 Vanowen Street, Suite 404</span>
-                <span className="block">Van Nuys, California 91405</span>
-              </p>
-          </div>
 
-          <div className="animate-rise relative aspect-[16/10] overflow-hidden rounded-2xl bg-stone-200">
-            <Image
-              src="/photos/blithe-room.jpg"
-              alt="Blithe Dental treatment room"
-              fill
-              priority
-              sizes="(max-width: 1024px) 100vw, 55vw"
-              className="object-cover object-center"
-            />
-            <div aria-hidden="true" className="pointer-events-none absolute inset-5 border border-ivory/70 sm:inset-8" />
+            </div>
+
+            {/* Office address */}
+            <p className="mt-10 text-sm font-medium leading-6 tracking-[0.08em] text-stone-600">
+              <span className="block">
+                15243 Vanowen Street, Suite 404
+              </span>
+              <span className="block">
+                Van Nuys, California 91405
+              </span>
+            </p>
+
           </div>
         </section>
 
