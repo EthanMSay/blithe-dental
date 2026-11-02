@@ -25,7 +25,7 @@
   --color-stone-300: var(--stone-300);
   --color-stone-200: var(--stone-200);
   --font-sans: var(--font-body);
-  --font-display: var(--font-display-family);
+  --font-display: var(--font-libre-baskerville);
 }
 
 * {

@@ -145,7 +145,7 @@ export function ReviewsCarousel({ reviews }: ReviewsCarouselProps) {
 
           <h2
             id="reviews-heading"
-            className="font-serif text-3xl leading-tight text-olive-900 sm:text-4xl lg:text-5xl"
+            className="font-display text-3xl leading-tight text-olive-900 sm:text-4xl lg:text-5xl"
           >
             Thoughtful care, shared experiences.
           </h2>

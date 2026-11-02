@@ -80,11 +80,9 @@ export default async function Home() {
     <div className="flex min-h-screen flex-col">
       <Header />
       <main className="flex flex-1 flex-col">
-        <section className="bg-ivory px-4 pt-6 pb-8 sm:px-8 lg:px-12">
-
+        <section className="bg-ivory px-2 pt-4 pb-8 sm:px-8 sm:pt-6 lg:px-12">
           {/* Hero image */}
-          <div className="relative mx-auto h-[80vh] min-h-[650px] w-full max-w-[1600px] overflow-hidden rounded-2xl">
-            <Image
+            <div className="relative mx-auto aspect-[16/9] w-full max-w-[1600px] overflow-hidden rounded-2xl sm:aspect-auto sm:h-[80vh] sm:min-h-[650px]">            <Image
               src="/photos/blithe-title.jpg"
               alt="Blithe Dental office"
               fill
@@ -92,17 +90,18 @@ export default async function Home() {
               sizes="100vw"
               className="object-cover object-center"
               style={{
-                transform: "translateX(3%) scale(1.06)",
+                objectPosition: "center center",
               }}
             />
-    
+
             {/* Centered welcome heading inside image */}
-            <div className="absolute inset-x-0 top-8 z-10 px-6 text-center sm:top-10 lg:top-12">
-              <p className="font-display text-[clamp(2rem,4vw,4rem)] leading-tight text-white drop-shadow-[0_2px_8px_rgba(0,0,0,0.7)]">
-                {"\u00A0"}{"\u00A0"}Welcome to Blithe Dental
+            <div className="absolute inset-x-0 top-8 z-10 px-4 text-center sm:top-10 sm:px-6 lg:top-12">
+              <p className="font-display text-[clamp(1.1rem,4.5vw,1.5rem)] leading-tight text-white drop-shadow-[0_2px_8px_rgba(0,0,0,0.7)] sm:text-[clamp(2rem,4vw,4rem)]">
+                Welcome to Blithe Dental
               </p>
             </div>
           </div>
+
 
           {/* Text underneath image */}
           <div className="animate-rise mx-auto mt-8 max-w-4xl text-center">
@@ -153,11 +152,12 @@ export default async function Home() {
 
         <section
           aria-labelledby="doctor-heading"
-          className="bg-olive-900 px-6 py-20 sm:py-24 lg:px-10 lg:py-28"
+          className="bg-olive-900 px-3 py-14 sm:px-6 sm:py-24 lg:px-10 lg:py-28"
         >
           <div className="mx-auto grid max-w-[1400px] items-center gap-14 lg:grid-cols-[1.4fr_0.9fr] lg:gap-16">            
+            
             {/* Blithe Dental team image */}
-            <div className="relative min-h-[20rem] overflow-hidden rounded-2xl bg-stone-200 sm:min-h-[26rem] lg:min-h-[30rem]">
+            <div className="relative aspect-[16/9] overflow-hidden rounded-2xl bg-stone-200 sm:aspect-auto sm:min-h-[26rem] lg:min-h-[30rem]">
               <Image
                 src="/photos/blithe-group.jpg"
                 alt="The Blithe Dental team"
@@ -165,8 +165,12 @@ export default async function Home() {
                 sizes="(max-width: 1024px) 100vw, 55vw"
                 className="object-cover object-center"
               />
-              <div aria-hidden="true" className="pointer-events-none absolute inset-5 border border-ivory/70 sm:inset-8" />
+              <div
+                aria-hidden="true"
+                className="pointer-events-none absolute inset-5 border border-ivory/70 sm:inset-8"
+              />
             </div>
+
 
             {/* Blithe Dental team content */}
             <div className="max-w-xl lg:pl-4">

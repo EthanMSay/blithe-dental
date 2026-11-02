@@ -1,16 +1,20 @@
+
 import type { Metadata } from "next";
-import { DM_Sans, Playfair_Display } from "next/font/google";
+import { DM_Sans, Libre_Baskerville } from "next/font/google";
 import { Footer } from "@/components/Footer";
 import "./globals.css";
 
 const bodyFont = DM_Sans({
   variable: "--font-body",
   subsets: ["latin"],
+  display: "swap",
 });
 
-const displayFont = Playfair_Display({
-  variable: "--font-display-family",
+const displayFont = Libre_Baskerville({
+  variable: "--font-libre-baskerville",
   subsets: ["latin"],
+  weight: ["400", "700"],
+  display: "swap",
 });
 
 export const metadata: Metadata = {
