@@ -93,13 +93,6 @@ export default async function Home() {
                 objectPosition: "center center",
               }}
             />
-
-            {/* Centered welcome heading inside image */}
-            <div className="absolute inset-x-0 top-8 z-10 px-4 text-center sm:top-10 sm:px-6 lg:top-12">
-              <p className="font-display text-[clamp(1.1rem,4.5vw,1.5rem)] leading-tight text-white drop-shadow-[0_2px_8px_rgba(0,0,0,0.7)] sm:text-[clamp(2rem,4vw,4rem)]">
-                Welcome to Blithe Dental
-              </p>
-            </div>
           </div>
 
 

@@ -164,7 +164,7 @@ export default function ServicesPage() {
                           </h2>
                         </div>
 
-                        <div className="flex min-w-0 w-full max-w-[58rem] flex-col gap-5 lg:pl-4 lg:pt-1.5">
+                        <div className="mx-auto flex min-w-0 w-full max-w-[52rem] flex-col gap-5 lg:pt-1.5">
                           <p className="w-full max-w-[45rem] text-base leading-7 text-ivory/80">
                             {description}
                           </p>
