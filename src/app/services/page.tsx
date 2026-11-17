@@ -29,9 +29,9 @@ const serviceCategories: ServiceCategory[] = [
     description:
       "Routine preventive care to help maintain oral health over time.",
     procedures: [
-      "Digital dental X-rays with reduced radiation exposure",
       "Comprehensive dental and oral examinations, including extraoral, intraoral, and soft tissue evaluations",
-      "Oral prophylaxis (professional dental cleaning) to remove plaque and tartar",
+      "Oral prophylaxis (thorough professional dental cleaning) to remove plaque and tartar buildup and improve gum health",
+      "Digital dental X-rays with reduced radiation exposure",
       "Fluoride treatments to help strengthen enamel and prevent tooth decay",
       "Pit and fissure sealants to help protect teeth against cavities",
     ],
@@ -43,12 +43,12 @@ const serviceCategories: ServiceCategory[] = [
     number: "02",
     title: "Restorative Dentistry",
     description:
-      "Restorative treatments designed to support comfort, function, and long-term oral health.",
+      "Restorative treatments designed to restore teeth for function, comfort and esthetics.",
     procedures: [
       "Direct fillings, including composite or tooth-colored restorations",
-      "Indirect restorations, including laboratory-fabricated inlays, onlays, and crowns",
-      "Fixed dental bridges and implant-supported crowns",
+      "Indirect restorations, including laboratory-fabricated inlays, onlays, crowns, and fixed bridges",
       "Partial dentures, including implant-supported or implant-retained options",
+      "Implant-supported crowns and bridges",
       "Full dentures",
     ],
     image: "/photos/dental-implant-diagram.gif",
